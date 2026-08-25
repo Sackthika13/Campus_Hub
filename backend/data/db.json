@@ -1,0 +1,293 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Sanjay Kumar",
+      "email": "sanjay@campus.edu",
+      "password": "$2a$10$yFEE8Q7R6.iO0M.v2wNf6uj8DphwS72B3ZgY06M54V5fD.tS4jT2q",
+      "role": "Student",
+      "department": "Computer Science",
+      "year": "3rd Year",
+      "skills": [
+        "React",
+        "TypeScript",
+        "Node.js"
+      ],
+      "certificates": [
+        "Smart India Hackathon 2025 Participant",
+        "AWS Certified Developer"
+      ],
+      "attendance": 87,
+      "completedAssignments": 14,
+      "totalAssignments": 16
+    },
+    {
+      "id": "u2",
+      "name": "Dr. Aruna Devi",
+      "email": "aruna@campus.edu",
+      "password": "$2a$10$yFEE8Q7R6.iO0M.v2wNf6uj8DphwS72B3ZgY06M54V5fD.tS4jT2q",
+      "role": "Faculty",
+      "department": "Information Technology",
+      "skills": [
+        "Machine Learning",
+        "Python",
+        "Data Science"
+      ]
+    },
+    {
+      "id": "u3",
+      "name": "Rohan Das",
+      "email": "rohan@campus.edu",
+      "password": "$2a$10$yFEE8Q7R6.iO0M.v2wNf6uj8DphwS72B3ZgY06M54V5fD.tS4jT2q",
+      "role": "Club Coordinator",
+      "department": "Electronics",
+      "clubName": "IoT & Robotics Club",
+      "skills": [
+        "Embedded Systems",
+        "Arduino",
+        "C++"
+      ]
+    },
+    {
+      "id": "u4",
+      "name": "Admin Office",
+      "email": "admin@campus.edu",
+      "password": "$2a$10$yFEE8Q7R6.iO0M.v2wNf6uj8DphwS72B3ZgY06M54V5fD.tS4jT2q",
+      "role": "Admin",
+      "department": "Administration"
+    },
+    {
+      "name": "Sackthi",
+      "email": "24ucb143sackthika@kgkite.ac.in",
+      "password": "$2a$10$XUHf7mXF1mMVnOBahzSQiefJyra/WP3.Ku6r3R20/KMw67laZ12bO",
+      "role": "Student",
+      "department": "Computer Science",
+      "year": "3rd Year",
+      "skills": [
+        "python"
+      ],
+      "certificates": [],
+      "attendance": 94,
+      "completedAssignments": 10,
+      "totalAssignments": 12,
+      "id": "usmbj3pmeer"
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "op1",
+      "title": "Summer Software Engineering Intern",
+      "type": "Internship",
+      "company": "Google India",
+      "department": "Computer Science / IT",
+      "yearRequirement": "3rd & 4th Year",
+      "description": "Looking for software engineering interns familiar with algorithms and web technologies.",
+      "link": "https://careers.google.com",
+      "postedBy": "u4",
+      "createdAt": "2026-07-15T06:01:12.912Z"
+    },
+    {
+      "id": "op2",
+      "title": "Smart India Hackathon 2026",
+      "type": "Hackathon",
+      "company": "AICTE / Govt. of India",
+      "department": "All Departments",
+      "yearRequirement": "All Years",
+      "description": "A nationwide initiative to provide students a platform to solve pressing problems of our daily lives.",
+      "link": "https://sih.gov.in",
+      "postedBy": "u4",
+      "createdAt": "2026-07-15T06:01:12.913Z"
+    },
+    {
+      "id": "op3",
+      "title": "Research Assistant - NLP",
+      "type": "Research opportunity",
+      "company": "AI Research Lab, Campus",
+      "department": "Computer Science",
+      "yearRequirement": "2nd, 3rd & 4th Year",
+      "description": "Work with Dr. Aruna on cutting edge Large Language Model fine-tuning projects.",
+      "link": "",
+      "postedBy": "u2",
+      "createdAt": "2026-07-15T06:01:12.913Z"
+    }
+  ],
+  "teams": [
+    {
+      "id": "t1",
+      "title": "Looking for UI/UX & React Dev for Hackathon",
+      "creatorId": "u1",
+      "creatorName": "Sanjay Kumar",
+      "projectDescription": "Building a Smart Campus platform for students to navigate, collaborate and manage tasks.",
+      "skillsNeeded": [
+        "React",
+        "Tailwind CSS",
+        "Figma"
+      ],
+      "members": [
+        "u1"
+      ],
+      "status": "Open",
+      "createdAt": "2026-07-15T06:01:12.913Z"
+    }
+  ],
+  "clubs": [
+    {
+      "id": "c1",
+      "name": "IoT & Robotics Club",
+      "coordinatorId": "u3",
+      "description": "Explore the world of connected devices, microcontrollers, and autonomous robots.",
+      "members": [
+        "u1",
+        "u3"
+      ],
+      "events": [
+        {
+          "id": "ev1",
+          "title": "Robo-Soccer Championship 2026",
+          "description": "Build your autonomous soccer bot and compete!",
+          "date": "2026-08-15",
+          "time": "10:00 AM",
+          "venue": "Main Auditorium",
+          "attendees": [
+            "u1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "name": "Coding Club",
+      "coordinatorId": "u2",
+      "description": "Improve algorithmic thinking, participate in competitive programming, and build projects.",
+      "members": [
+        "u1",
+        "u2"
+      ],
+      "events": [
+        {
+          "id": "ev2",
+          "title": "CodeSprint Weekly Challenge",
+          "description": "A 3-hour competitive coding challenge with exciting prizes.",
+          "date": "2026-07-20",
+          "time": "02:00 PM",
+          "venue": "Lab 3",
+          "attendees": []
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "pr1",
+      "title": "CampusHub - Virtual Community Platform",
+      "description": "A comprehensive solution for student collaboration, resource sharing, and navigation.",
+      "studentId": "u1",
+      "studentName": "Sanjay Kumar",
+      "category": "Full Stack Development",
+      "githubUrl": "https://github.com/example/campushub",
+      "liveUrl": "https://campushub.vercel.app",
+      "likes": [
+        "u2",
+        "u3"
+      ],
+      "comments": [
+        {
+          "id": "cm1",
+          "userName": "Dr. Aruna Devi",
+          "text": "Excellent project concept! Make sure to deploy and test with real students.",
+          "createdAt": "2026-07-15T06:01:12.913Z"
+        }
+      ],
+      "createdAt": "2026-07-15T06:01:12.913Z"
+    }
+  ],
+  "resources": [
+    {
+      "id": "r1",
+      "title": "Database Management Systems Lecture Notes",
+      "category": "Notes",
+      "department": "Computer Science",
+      "fileUrl": "#",
+      "fileName": "DBMS_Unit1_Notes.pdf",
+      "uploadedBy": "u1",
+      "uploaderName": "Sanjay Kumar",
+      "verified": true,
+      "verifiedBy": "Dr. Aruna Devi",
+      "createdAt": "2026-07-15T06:01:12.913Z"
+    },
+    {
+      "id": "r2",
+      "title": "Design & Analysis of Algorithms Previous Year Question Paper",
+      "category": "Previous question papers",
+      "department": "Computer Science",
+      "fileUrl": "#",
+      "fileName": "DAA_EndSem_2025.pdf",
+      "uploadedBy": "u1",
+      "uploaderName": "Sanjay Kumar",
+      "verified": false,
+      "verifiedBy": "",
+      "createdAt": "2026-07-15T06:01:12.913Z"
+    }
+  ],
+  "discussions": [
+    {
+      "id": "d1",
+      "title": "How to prepare for Google STEP Internship?",
+      "category": "Placement",
+      "authorId": "u1",
+      "authorName": "Sanjay Kumar",
+      "content": "Hi everyone! I am a 2nd year student and want to apply for the Google STEP internship. Any guidance on DSA topics to cover?",
+      "replies": [
+        {
+          "id": "rp1",
+          "authorName": "Dr. Aruna Devi",
+          "content": "Focus heavily on basic Data Structures: Arrays, Trees, Recursion, and basic Graph traversals (DFS/BFS). Solve standard problems on LeetCode.",
+          "createdAt": "2026-07-15T06:01:12.913Z"
+        }
+      ],
+      "createdAt": "2026-07-15T06:01:12.913Z"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "ac1",
+      "title": "Smart India Hackathon 1st Prize Winners",
+      "studentName": "Team HackBusters (Sanjay & Co.)",
+      "description": "Won the first prize of ₹1,00,000 in the Smart Campus track at SIH 2025.",
+      "category": "Hackathon winners",
+      "date": "2025-12-18"
+    },
+    {
+      "id": "ac2",
+      "title": "Paper Publication on Edge AI",
+      "studentName": "Aditya Mohan",
+      "description": "Published a research paper on 'Resource-constrained Image Classification' in IEEE Access.",
+      "category": "Publications",
+      "date": "2026-04-10"
+    }
+  ],
+  "lostfound": [
+    {
+      "id": "lf1",
+      "title": "Black HP Laptop Charger Lost",
+      "type": "Lost",
+      "location": "Central Library, 2nd Floor",
+      "date": "2026-07-12",
+      "photo": "",
+      "contactInfo": "9876543210",
+      "reportedBy": "u1",
+      "reportedByName": "Sanjay Kumar",
+      "resolved": false
+    }
+  ],
+  "notifications": [
+    {
+      "id": "n1",
+      "userId": "u1",
+      "title": "Welcome to CampusHub!",
+      "message": "Start exploring opportunities, sharing resources and finding teammates.",
+      "read": false,
+      "createdAt": "2026-07-15T06:01:12.913Z"
+    }
+  ]
+}
