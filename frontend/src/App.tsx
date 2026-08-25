@@ -16,6 +16,8 @@ import { DiscussionForum } from './pages/DiscussionForum';
 import { Achievements } from './pages/Achievements';
 import { LostFound } from './pages/LostFound';
 import { CampusNavigation } from './pages/CampusNavigation';
+import { StudyHub } from './pages/StudyHub';
+import { Leaderboard } from './pages/Leaderboard';
 import { NexusAIModal } from './components/NexusAIModal';
 import { Bot } from 'lucide-react';
 
@@ -71,6 +73,8 @@ const AppContent: React.FC = () => {
         <div className="p-8 max-w-7xl w-full mx-auto flex-1">
           <Routes>
             <Route path="/" element={<Dashboard />} />
+            <Route path="/study-hub" element={<StudyHub />} />
+            <Route path="/leaderboard" element={<Leaderboard />} />
             <Route path="/gradepulse" element={<GradePulse />} />
             <Route path="/unimarket" element={<UniMarket />} />
             <Route path="/bitetrack" element={<BiteTrack />} />

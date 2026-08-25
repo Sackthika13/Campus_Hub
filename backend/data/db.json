@@ -289,5 +289,20 @@
       "read": false,
       "createdAt": "2026-07-15T06:01:12.913Z"
     }
+  ],
+  "leaderboard": [
+    {
+      "userId": "usmbj3pmeer",
+      "name": "Sackthi",
+      "department": "Computer Science",
+      "xp": 250,
+      "level": 2,
+      "title": "Initiate Scholar",
+      "badges": [
+        "Campus Novice"
+      ],
+      "streakDays": 1,
+      "id": "le81b2mevde"
+    }
   ]
 }

@@ -16,7 +16,9 @@ import {
   GraduationCap,
   Sparkles,
   ShoppingCart,
-  Utensils
+  Utensils,
+  Headphones,
+  Trophy
 } from 'lucide-react';
 
 interface NavbarProps {
@@ -31,6 +33,8 @@ export const Navbar: React.FC<NavbarProps> = ({ onLogout }) => {
 
   const navItems = [
     { name: 'Dashboard', path: '/', icon: LayoutDashboard, roles: ['Student', 'Faculty', 'Club Coordinator', 'Admin'] },
+    { name: 'Study Hub (Focus)', path: '/study-hub', icon: Headphones, roles: ['Student', 'Faculty', 'Club Coordinator', 'Admin'] },
+    { name: 'Campus Karma (XP)', path: '/leaderboard', icon: Trophy, roles: ['Student', 'Faculty', 'Club Coordinator', 'Admin'] },
     { name: 'GradePulse (CGPA)', path: '/gradepulse', icon: GraduationCap, roles: ['Student', 'Faculty', 'Club Coordinator', 'Admin'] },
     { name: 'UniMarket', path: '/unimarket', icon: ShoppingCart, roles: ['Student', 'Faculty', 'Club Coordinator', 'Admin'] },
     { name: 'BiteTrack (Food)', path: '/bitetrack', icon: Utensils, roles: ['Student', 'Faculty', 'Club Coordinator', 'Admin'] },

@@ -354,6 +354,129 @@ const defaultSeed = {
       status: "Busy",
       popularItems: ["Chocolate Muffin", "Iced Latte", "Veg Patty"]
     }
+  ],
+  studyRooms: [
+    {
+      id: "sr1",
+      title: "Library 3rd Floor Silent Zone",
+      topic: "Quiet Focus & Reading",
+      hostName: "Sanjay Kumar",
+      hostId: "u1",
+      maxMembers: 8,
+      members: ["u1", "u2"],
+      soundscape: "Library Rain",
+      status: "Active",
+      createdAt: new Date().toISOString()
+    },
+    {
+      id: "sr2",
+      title: "CS301 Algorithm Crunch Sprint",
+      topic: "Graph Traversals & Dynamic Programming",
+      hostName: "Dr. Aruna Devi",
+      hostId: "u2",
+      maxMembers: 6,
+      members: ["u1", "u3"],
+      soundscape: "Cyber Lofi",
+      status: "Active",
+      createdAt: new Date().toISOString()
+    },
+    {
+      id: "sr3",
+      title: "SIH Hackathon Brainstorming",
+      topic: "Smart Campus Architecture & IoT",
+      hostName: "Rohan Das",
+      hostId: "u3",
+      maxMembers: 10,
+      members: ["u3"],
+      soundscape: "Coffee Shop",
+      status: "Active",
+      createdAt: new Date().toISOString()
+    }
+  ],
+  leaderboard: [
+    {
+      userId: "u1",
+      name: "Sanjay Kumar",
+      department: "Computer Science",
+      xp: 1450,
+      level: 7,
+      title: "Campus Polymath",
+      badges: ["Code Guru", "Resource Maven", "SIH Winner"],
+      streakDays: 14
+    },
+    {
+      userId: "u2",
+      name: "Dr. Aruna Devi",
+      department: "Information Technology",
+      xp: 2800,
+      level: 12,
+      title: "Faculty Luminary",
+      badges: ["Top Mentor", "Research Titan", "Gold Contributor"],
+      streakDays: 28
+    },
+    {
+      userId: "u3",
+      name: "Rohan Das",
+      department: "Electronics",
+      xp: 1120,
+      level: 5,
+      title: "Robotics Vanguard",
+      badges: ["Circuit Master", "Club Lead"],
+      streakDays: 9
+    }
+  ],
+  quests: [
+    {
+      id: "q1",
+      title: "Library Deep Work",
+      description: "Complete 1 Pomodoro session in Study Hub",
+      xpReward: 100,
+      category: "Academic",
+      completedBy: ["u1"]
+    },
+    {
+      id: "q2",
+      title: "Knowledge Share",
+      description: "Upload or verify a course notes PDF in Resources",
+      xpReward: 150,
+      category: "Community",
+      completedBy: []
+    },
+    {
+      id: "q3",
+      title: "Campus Helper",
+      description: "Answer a query or post on Discussion Forum",
+      xpReward: 80,
+      category: "Mentorship",
+      completedBy: ["u1"]
+    },
+    {
+      id: "q4",
+      title: "Peer Collaboration",
+      description: "Join a virtual study room or team post",
+      xpReward: 120,
+      category: "Collaboration",
+      completedBy: []
+    }
+  ],
+  eventPasses: [
+    {
+      id: "ep1",
+      eventId: "ev1",
+      clubId: "c1",
+      userId: "u1",
+      userName: "Sanjay Kumar",
+      userEmail: "sanjay@campus.edu",
+      eventTitle: "Robo-Soccer Championship 2026",
+      date: "2026-08-15",
+      time: "10:00 AM",
+      venue: "Main Auditorium",
+      seatNumber: "A-14",
+      passCode: "UNIPASS-ROBO-9482",
+      status: "VALID",
+      checkedIn: false,
+      createdAt: new Date().toISOString()
+    }
   ]
 };
 

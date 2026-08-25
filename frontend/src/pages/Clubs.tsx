@@ -1,7 +1,9 @@
 import React, { useEffect, useState, useCallback } from 'react';
 import { useAuth } from '../context/AuthContext';
 import { API_BASE } from '../config';
-import { Calendar, Users, Plus, MapPin, CheckCircle, Info } from 'lucide-react';
+import { Calendar, Users, Plus, MapPin, CheckCircle, Info, Ticket } from 'lucide-react';
+import { EventPassModal } from '../components/EventPassModal';
+import type { EventPass } from '../components/EventPassModal';
 
 interface ClubEvent {
   id: string;
@@ -41,6 +43,36 @@ export const Clubs: React.FC = () => {
   const [clubName, setClubName] = useState('');
   const [clubDesc, setClubDesc] = useState('');
   const [clubError, setClubError] = useState('');
+
+  // Event Pass Modal State
+  const [activePass, setActivePass] = useState<EventPass | null>(null);
+  const [isPassModalOpen, setIsPassModalOpen] = useState(false);
+
+  const handleOpenPass = async (event: ClubEvent, clubId: string) => {
+    if (!user) return;
+    try {
+      const res = await fetch(`${API_BASE}/eventpasses/generate`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          eventId: event.id,
+          clubId,
+          userId: user.id,
+          eventTitle: event.title,
+          date: event.date,
+          time: event.time,
+          venue: event.venue
+        })
+      });
+      if (res.ok) {
+        const pass = await res.json();
+        setActivePass(pass);
+        setIsPassModalOpen(true);
+      }
+    } catch (err) {
+      console.error('Error fetching event pass:', err);
+    }
+  };
 
   const fetchClubs = useCallback(() => {
     if (!token) return;
@@ -394,20 +426,28 @@ export const Clubs: React.FC = () => {
                           </div>
                         </div>
 
-                        <div className="flex flex-col justify-center items-start md:items-end min-w-[120px]">
+                        <div className="flex flex-col justify-center items-start md:items-end min-w-[140px] space-y-2">
                           {isRegistered ? (
-                            <div className="bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-[10px] font-bold px-3 py-1.5 rounded-lg flex items-center gap-1.5">
-                              <CheckCircle className="h-3.5 w-3.5" /> Registered
+                            <div className="flex flex-col items-end gap-1.5">
+                              <div className="bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-[10px] font-bold px-3 py-1.5 rounded-lg flex items-center gap-1.5">
+                                <CheckCircle className="h-3.5 w-3.5" /> Registered
+                              </div>
+                              <button
+                                onClick={() => handleOpenPass(event, selectedClub.id)}
+                                className="bg-indigo-600/30 hover:bg-indigo-600 border border-indigo-500/30 text-indigo-200 hover:text-white text-[10px] font-bold px-3 py-1.5 rounded-lg transition flex items-center gap-1 shadow"
+                              >
+                                <Ticket className="h-3.5 w-3.5" /> View Ticket Pass
+                              </button>
                             </div>
                           ) : (
                             <button
                               onClick={() => handleRegisterEvent(selectedClub.id, event.id)}
-                              className="bg-indigo-600 hover:bg-indigo-700 text-white text-[11px] font-bold px-4 py-2 rounded-xl transition"
+                              className="bg-indigo-600 hover:bg-indigo-700 text-white text-[11px] font-bold px-4 py-2 rounded-xl transition shadow-md"
                             >
                               Register Now
                             </button>
                           )}
-                          <span className="text-[9px] text-slate-500 mt-2 font-medium">
+                          <span className="text-[9px] text-slate-500 font-medium">
                             {event.attendees.length} attending
                           </span>
                         </div>
@@ -427,6 +467,13 @@ export const Clubs: React.FC = () => {
         </div>
 
       </div>
+
+      {/* Global Event Ticket Pass Modal */}
+      <EventPassModal
+        pass={activePass}
+        isOpen={isPassModalOpen}
+        onClose={() => setIsPassModalOpen(false)}
+      />
     </div>
   );
 };

@@ -43,6 +43,9 @@ const notificationRoutes = require('./routes/notifications');
 const gradepulseRoutes = require('./routes/gradepulse');
 const unimarketRoutes = require('./routes/unimarket');
 const bitetrackRoutes = require('./routes/bitetrack');
+const studyroomRoutes = require('./routes/studyrooms');
+const gamificationRoutes = require('./routes/gamification');
+const eventpassRoutes = require('./routes/eventpasses');
 
 // Mount Routes
 app.use('/api/auth', authRoutes);
@@ -58,6 +61,9 @@ app.use('/api/notifications', notificationRoutes);
 app.use('/api/gradepulse', gradepulseRoutes);
 app.use('/api/unimarket', unimarketRoutes);
 app.use('/api/bitetrack', bitetrackRoutes);
+app.use('/api/studyrooms', studyroomRoutes);
+app.use('/api/gamification', gamificationRoutes);
+app.use('/api/eventpasses', eventpassRoutes);
 
 // Socket.IO event handler
 io.on('connection', (socket) => {
